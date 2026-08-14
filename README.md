@@ -1,10 +1,10 @@
 <img width="1415" height="782" alt="Financial Scam   Fraud - Dashboard 1" src="https://github.com/user-attachments/assets/480e5888-d7a8-431c-bace-ff060c2befd3" />
 
-Global Scams and Financial Fraud Analysis
+Primary Analysis: Financial Fraud Analysis
 
 <img width="762" height="431" alt="Dashboard 2" src="https://github.com/user-attachments/assets/681c6533-06b6-4d25-af8e-01448c9a8956" />
 
-Financial Fraud Analysis
+Secondary Analysis: Global Scams and Financial Fraud Analysis
 
 https://drive.google.com/drive/folders/1Ri2RTTk5BxKP5vOzDKA51ch6AJrH2hu_?usp=drive_link
 
